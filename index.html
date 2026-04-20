@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EOD Feedback</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+<body>
+
+<div class="overlay">
+
+  <div class="form-box">
+    <h1>Daily Work Report</h1>
+    <p class="subtitle">Track your progress. Stay productive.</p>
+
+    <form id="feedbackForm">
+      <input type="text" id="name" placeholder="Employee Name" required>
+
+      <input type="date" id="date" required>
+
+      <textarea id="work" placeholder="What did you complete today?" required></textarea>
+
+      <textarea id="challenges" placeholder="Any blockers or challenges?"></textarea>
+
+      <textarea id="plan" placeholder="Plan for tomorrow"></textarea>
+
+      <button type="submit">Submit Report</button>
+    </form>
+
+    <p id="message"></p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
